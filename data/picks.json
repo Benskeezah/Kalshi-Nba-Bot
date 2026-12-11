@@ -1,12 +1,12 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T05:57:00.115980+00:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T08:25:19.283353+00:00",
  "mock": false,
  "log": [
-  "Stats: +2 games (latest 2026-12-09T02:30Z).",
+  "Stats: +13 games (latest 2026-12-11T03:30Z).",
   "Settled 0 earlier predictions.",
-  "0 open prop markets for 2026-12-09.",
-  "Sportsbook check skipped: saving credits (380 credits left for 46 runs this month at ~9 per game).",
+  "0 open prop markets for 2026-12-11.",
+  "Sportsbook check skipped: no games today.",
   "Value watchlist: 0 practice pick(s)."
  ],
  "picks": [],
