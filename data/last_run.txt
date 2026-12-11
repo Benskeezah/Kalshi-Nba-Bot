@@ -1,6 +1,6 @@
   Season 2026: 0 new games to fetch
-  Season 2027: 13 new games to fetch
-Stats: +13 games (latest 2026-12-11T03:30Z).
+  Season 2027: 0 new games to fetch
+Stats: +0 games (latest 2026-12-11T03:30Z).
 Settled 0 earlier predictions.
 0 open prop markets for 2026-12-11.
 Sportsbook check skipped: no games today.
